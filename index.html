@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chinteshwar Pawar - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <header>
+    <h1>Chinteshwar Pawar</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <img src="images/your-photo.jpg" alt="Profile Photo" class="profile-img">
+    <h2>Welcome to My Portfolio</h2>
+    <p>I’m a frontend developer passionate about building responsive UIs and real-world web applications.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a Computer Science graduate from G H Raisoni College of Engineering and Management, Nagpur. With internship experience in both frontend development and Java, I specialize in crafting interactive and optimized user experiences.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div class="card">HTML5</div>
+      <div class="card">CSS3</div>
+      <div class="card">Bootstrap</div>
+      <div class="card">JavaScript</div>
+      <div class="card">React.js</div>
+      <div class="card">MySQL</div>
+      <div class="card">Java</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="card">
+        <h3>Socket.io Chat App</h3>
+        <p>Built a real-time chat UI in React.js with live updates, typing indicators, and dynamic rooms using Socket.io.</p>
+      </div>
+      <div class="card">
+        <h3>Migradent Clinic Website</h3>
+        <p>Created an interactive React website with booking forms, admin panels, pagination, and responsive design.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:chinteshwarpawar501@gmail.com">chinteshwarpawar501@gmail.com</a></p>
+    <p>Phone: <a href="tel:+919340323651">+91 93403 23651</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/chinteshwar-pawar-b854b721a" target="_blank">linkedin.com/in/chinteshwar-pawar</a></p>
+    <p>GitHub: <a href="https://github.com/chinteshwar21" target="_blank">github.com/chinteshwar21</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Chinteshwar Pawar. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const sections = document.querySelectorAll("section");
+      sections.forEach(section => {
+        section.style.opacity = 0;
+        setTimeout(() => {
+          section.style.opacity = 1;
+        }, 300);
+      });
+    });
+  </script>
+
+</body>
+</html>
